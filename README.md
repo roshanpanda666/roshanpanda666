@@ -16,7 +16,7 @@
 </p>
 
 <p align="center">
-  <img width="100%" src="./assets/fireworks.svg" alt="fireworks over the city"/>
+  <img width="100%" src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution hologram"/>
 </p>
 
 ---
@@ -72,7 +72,7 @@ prime_directive: "First, solve the problem. Then, build an AI agent that solves 
 </p>
 
 <p align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/roshanpanda666/roshanpanda666/output/github-snake-dark.svg" alt="neon snake eating my contribution graph"/>
+  <img width="100%" src="./assets/fireworks.svg" alt="every week of my contribution graph launches as a firework"/>
 </p>
 
 ---
