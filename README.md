@@ -16,7 +16,7 @@
 </p>
 
 <p align="center">
-  <img width="100%" src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution hologram"/>
+  <img width="100%" src="./assets/fireworks.svg" alt="fireworks over the city"/>
 </p>
 
 ---
