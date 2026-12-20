@@ -1,11 +1,15 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=900&size=58&duration=3500&pause=1500&color=00F0FF&center=true&vCenter=true&width=820&height=110&lines=R+O+S+H+A+N;R+.+O+.+X+.+I+.+A+.+N" alt="ROSHAN"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=900&size=58&duration=3500&pause=2500&color=00F0FF&center=true&vCenter=true&width=820&height=110&lines=R+O+S+H+A+N" alt="ROSHAN"/>
   <br/>
   <img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=16&duration=4000&pause=2000&color=C4B5FD&center=true&vCenter=true&width=820&height=30&lines=SYSTEM+ARCHITECT+%E2%80%A2+AI+%26+AUTOMATION+%E2%80%A2+AIoT+%E2%80%A2+FULL-STACK" alt="subtitle"/>
 </p>
 
 <p align="center">
-  <a href="https://roxian-space.vercel.app"><img src="https://img.shields.io/badge/%E2%97%89_PORTFOLIO-roxian--space-00f0ff?style=for-the-badge&labelColor=000000"/></a>
+  <img src="./assets/rose-bot.gif" width="260" alt="neon robot waving hello"/>
+</p>
+
+<p align="center">
+  <a href="https://roxian-space.vercel.app"><img src="https://img.shields.io/badge/%E2%97%89_PORTFOLIO-launch-00f0ff?style=for-the-badge&labelColor=000000"/></a>
   <a href="https://www.linkedin.com/in/sabyasachi-panda-351870256/"><img src="https://img.shields.io/badge/%E2%97%89_LINKEDIN-connect-7c3aed?style=for-the-badge&labelColor=000000"/></a>
   <a href="https://x.com/Roshan_panda007"><img src="https://img.shields.io/badge/%E2%97%89_X-transmit-ff2bd6?style=for-the-badge&labelColor=000000"/></a>
   <a href="mailto:sabyasachipanda410@gmail.com"><img src="https://img.shields.io/badge/%E2%97%89_MAIL-uplink-22c55e?style=for-the-badge&labelColor=000000"/></a>
@@ -16,7 +20,7 @@
 </p>
 
 <p align="center">
-  <img width="100%" src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution hologram"/>
+  <img width="100%" src="./profile-3d-contrib/profile-rainbow-animate.svg" alt="3D contribution hologram"/>
 </p>
 
 ---
