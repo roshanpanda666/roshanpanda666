@@ -75,4 +75,6 @@ prime_directive: "First, solve the problem. Then, build an AI agent that solves 
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=14&duration=3000&pause=1000&color=FF2BD6&center=true&vCenter=true&width=600&lines=%2F%2F+END+OF+TRANSMISSION;%2F%2F+RESPONSE+CHANNEL+OPEN"/>
+  <br/>
+  <img src="https://komarev.com/ghpvc/?username=roshanpanda666&label=views&color=5b21b6&style=flat-square&labelColor=0d1117"/>
 </p>
