@@ -25,8 +25,8 @@
 
 ```yaml
 operator:        Sabyasachi "Roshan" Panda
-class:           System Architect // AI & Automation Solutions Developer
-station:         Alphalake AI  ·  Bhubaneswar, Earth
+class:           System Architect // AI & Automation Developer
+station:         Bhubaneswar, Earth
 specialty:       [ AI agents, automation bots, AIoT, distributed backends ]
 current_op:      R.O.S.E. — Jarvis-style assistant that controls my laptop + phone
 prime_directive: "First, solve the problem. Then, build an AI agent that solves all problems."
