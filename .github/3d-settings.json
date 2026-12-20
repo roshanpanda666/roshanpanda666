@@ -1,0 +1,15 @@
+{
+  "type": "rainbow",
+  "growingAnimation": true,
+  "fileName": "profile-rainbow-animate.svg",
+  "darkMode": true,
+  "backgroundColor": "#04050b",
+  "foregroundColor": "#e6ecff",
+  "strongColor": "#00f0ff",
+  "weakColor": "#8b9cc8",
+  "radarColor": "#ff2bd6",
+  "saturation": "70%",
+  "contribLightness": ["18%", "32%", "42%", "52%", "62%"],
+  "duration": "8s",
+  "hueRatio": -2.5
+}
