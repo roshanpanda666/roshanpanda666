@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/rose-bot.gif" width="260" alt="neon robot waving hello"/>
+  <img src="./assets/rose-hud.gif" width="620" alt="R.O.S.E. holographic AI core booting up"/>
 </p>
 
 <p align="center">
