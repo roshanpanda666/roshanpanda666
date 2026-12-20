@@ -1,12 +1,7 @@
-<!-- ═════════════ BOOT SEQUENCE ═════════════ -->
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=900&size=58&duration=3500&pause=1500&color=00F0FF&center=true&vCenter=true&width=820&height=110&lines=R+O+S+H+A+N;R+.+O+.+X+.+I+.+A+.+N" alt="ROSHAN"/>
   <br/>
   <img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=16&duration=4000&pause=2000&color=C4B5FD&center=true&vCenter=true&width=820&height=30&lines=SYSTEM+ARCHITECT+%E2%80%A2+AI+%26+AUTOMATION+%E2%80%A2+AIoT+%E2%80%A2+FULL-STACK" alt="subtitle"/>
-</p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=20&duration=2600&pause=700&color=FF2BD6&center=true&vCenter=true&width=760&lines=%3E+INITIALIZING+NEURAL+LINK...;%3E+IDENTITY%3A+SABYASACHI+%22ROSHAN%22+PANDA;%3E+ROLE%3A+AI+%26+AUTOMATION+SOLUTIONS+DEV+%40+ALPHALAKE+AI;%3E+BUILDING%3A+R.O.S.E.+%E2%80%94+A+JARVIS+THAT+RUNS+MY+MACHINES;%3E+STATUS%3A+ONLINE.+ALL+SYSTEMS+NOMINAL." alt="boot sequence"/>
 </p>
 
 <p align="center">
@@ -20,7 +15,6 @@
   <img src="https://komarev.com/ghpvc/?username=roshanpanda666&label=SIGNALS%20RECEIVED&color=00f0ff&style=for-the-badge&labelColor=000000"/>
 </p>
 
-<!-- ═════════════ HOLOGRAM: 3D CONTRIBUTION CITY ═════════════ -->
 <p align="center">
   <img width="100%" src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution hologram"/>
 </p>
@@ -30,11 +24,11 @@
 ## `[01]` // OPERATOR FILE
 
 ```yaml
-operator:      Sabyasachi "Roshan" Panda
-class:         System Architect // AI & Automation Solutions Developer
-station:       Alphalake AI  ·  Bhubaneswar, Earth
-specialty:     [ AI agents, automation bots, AIoT, distributed backends ]
-current_op:    R.O.S.E. — Jarvis-style assistant that controls my laptop + phone
+operator:        Sabyasachi "Roshan" Panda
+class:           System Architect // AI & Automation Solutions Developer
+station:         Alphalake AI  ·  Bhubaneswar, Earth
+specialty:       [ AI agents, automation bots, AIoT, distributed backends ]
+current_op:      R.O.S.E. — Jarvis-style assistant that controls my laptop + phone
 prime_directive: "First, solve the problem. Then, build an AI agent that solves all problems."
 ```
 
