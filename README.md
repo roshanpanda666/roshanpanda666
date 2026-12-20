@@ -12,10 +12,6 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=roshanpanda666&label=SIGNALS%20RECEIVED&color=00f0ff&style=for-the-badge&labelColor=000000"/>
-</p>
-
-<p align="center">
   <img width="100%" src="./profile-3d-contrib/profile-rainbow-animate.svg" alt="3D contribution hologram"/>
 </p>
 
