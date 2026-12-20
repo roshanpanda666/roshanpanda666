@@ -1,141 +1,88 @@
-<h1 align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=00F715&center=true&vCenter=true&width=435&lines=Hi+%F0%9F%91%8B%2C+I'm+Sabyasachi(Roshan)+Panda;Full-Stack+Developer+📐;AI+Enthusiast+🤖;System+Architect+%26+Open+Source+Lover+🖥️;IOT+%26+Tinkerer+🦾;">
-  </a>
-</h1>
+<!-- ═════════════ BOOT SEQUENCE ═════════════ -->
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=900&size=58&duration=3500&pause=1500&color=00F0FF&center=true&vCenter=true&width=820&height=110&lines=R+O+S+H+A+N;R+.+O+.+X+.+I+.+A+.+N" alt="ROSHAN"/>
+  <br/>
+  <img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=16&duration=4000&pause=2000&color=C4B5FD&center=true&vCenter=true&width=820&height=30&lines=SYSTEM+ARCHITECT+%E2%80%A2+AI+%26+AUTOMATION+%E2%80%A2+AIoT+%E2%80%A2+FULL-STACK" alt="subtitle"/>
+</p>
 
-<div align="center">
-  <img align="right" alt="chappie" width="400" src="https://i.pinimg.com/originals/4a/65/16/4a6516eefcb386cb4c8e702f81f9e81c.gif">
-  
-  [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://space-portfolio-of-roxian.vercel.app/)
-  [![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/roshan_panda007)
-  [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/sabyasachi-panda)
-</div>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=20&duration=2600&pause=700&color=FF2BD6&center=true&vCenter=true&width=760&lines=%3E+INITIALIZING+NEURAL+LINK...;%3E+IDENTITY%3A+SABYASACHI+%22ROSHAN%22+PANDA;%3E+ROLE%3A+AI+%26+AUTOMATION+SOLUTIONS+DEV+%40+ALPHALAKE+AI;%3E+BUILDING%3A+R.O.S.E.+%E2%80%94+A+JARVIS+THAT+RUNS+MY+MACHINES;%3E+STATUS%3A+ONLINE.+ALL+SYSTEMS+NOMINAL." alt="boot sequence"/>
+</p>
 
----
+<p align="center">
+  <a href="https://roxian-space.vercel.app"><img src="https://img.shields.io/badge/%E2%97%89_PORTFOLIO-roxian--space-00f0ff?style=for-the-badge&labelColor=000000"/></a>
+  <a href="https://www.linkedin.com/in/sabyasachi-panda-351870256/"><img src="https://img.shields.io/badge/%E2%97%89_LINKEDIN-connect-7c3aed?style=for-the-badge&labelColor=000000"/></a>
+  <a href="https://x.com/Roshan_panda007"><img src="https://img.shields.io/badge/%E2%97%89_X-transmit-ff2bd6?style=for-the-badge&labelColor=000000"/></a>
+  <a href="mailto:sabyasachipanda410@gmail.com"><img src="https://img.shields.io/badge/%E2%97%89_MAIL-uplink-22c55e?style=for-the-badge&labelColor=000000"/></a>
+</p>
 
-### 🛠 Tech Stack
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=roshanpanda666&label=SIGNALS%20RECEIVED&color=00f0ff&style=for-the-badge&labelColor=000000"/>
+</p>
 
-#### 🌐 Frontend
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Redux](https://img.shields.io/badge/Redux-593D88?style=for-the-badge&logo=redux&logoColor=white)
-
-#### ⚙️ Backend
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![PyMongo](https://img.shields.io/badge/PyMongo-4DB33D?style=for-the-badge&logo=mongodb&logoColor=white)
-![Mongoose](https://img.shields.io/badge/Mongoose-880000?style=for-the-badge&logo=mongodb&logoColor=white)
-
-#### 🖥️ GUI Desktop Apps
-![Tkinter](https://img.shields.io/badge/Tkinter-FFDF00?style=for-the-badge&logo=python&logoColor=black)
-![CustomTkinter](https://img.shields.io/badge/CustomTkinter-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![PyQt](https://img.shields.io/badge/PyQt-41CD52?style=for-the-badge&logo=qt&logoColor=white)
-
-
-#### 📦 Databases & Auth
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![ChromaDB](https://img.shields.io/badge/ChromaDB-6E44FF?style=for-the-badge&logo=chromadb&logoColor=white)
-![NextAuth](https://img.shields.io/badge/NextAuth.js-000000?style=for-the-badge&logo=vercel&logoColor=white)
-
-#### 🤖 AI & ML Stack
-![LangChain](https://img.shields.io/badge/LangChain-00ffb3?style=for-the-badge&logo=langchain&logoColor=black)
-![ChromaDB](https://img.shields.io/badge/ChromaDB-6E44FF?style=for-the-badge&logo=chromadb&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit_Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-27338e?style=for-the-badge&logo=OpenCV&logoColor=white)
-![MediaPipe](https://img.shields.io/badge/MediaPipe-FF6C37?style=for-the-badge&logo=google&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Gemini](https://img.shields.io/badge/Gemini_AI-4285F4?style=for-the-badge&logo=google&logoColor=white)
-![Teachable Machine](https://img.shields.io/badge/Teachable_Machine-FFCA28?style=for-the-badge&logo=google&logoColor=black)
-
-#### 🔩 Hardware & IoT
-![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
-![Firmata](https://img.shields.io/badge/PyFirmata-000000?style=for-the-badge&logo=python&logoColor=white)
-![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-C51A4A?style=for-the-badge&logo=raspberrypi&logoColor=white)
-
-#### 🧰 Tools
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white)
+<!-- ═════════════ HOLOGRAM: 3D CONTRIBUTION CITY ═════════════ -->
+<p align="center">
+  <img width="100%" src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution hologram"/>
+</p>
 
 ---
 
-<details>
-<summary>🚀 Featured Projects</summary>
+## `[01]` // OPERATOR FILE
 
-### 🛡️ S.A.D.I.A.S.C. - Smart Anomaly Detection Intelligence and Surveillance Cam  
-🔐 **Face Auth** | 🧠 **AI Intruder Detection** | 🌩️ **Cloud Sync** | 🖥️ **Next.js + CustomTk GUI**  
-> A smart surveillance system with real-time alerts, multi-cluster MongoDB integration, and face-recognition-based access.  
-[💻 Source Code](#)
-
----
-
-### 🎯 D.A.A.T.S. - Defensive Autonomous AI-based Turret System  
-🤖 **Joystick + AI + Face/Hand/Head Control**  
-> Intelligent turret system using MediaPipe + servo hardware. Built for defense, trained for precision.  
-[💻 GitHub](#)
+```yaml
+operator:      Sabyasachi "Roshan" Panda
+class:         System Architect // AI & Automation Solutions Developer
+station:       Alphalake AI  ·  Bhubaneswar, Earth
+specialty:     [ AI agents, automation bots, AIoT, distributed backends ]
+current_op:    R.O.S.E. — Jarvis-style assistant that controls my laptop + phone
+prime_directive: "First, solve the problem. Then, build an AI agent that solves all problems."
+```
 
 ---
 
-### 📦 STOXY - Smart Inventory Manager  
-📈 **Real-Time Object Detection** | 📊 **Dashboard Insights**  
-> Inventory system powered by AI and cloud tech. Admin and User modes for seamless tracking.  
-[🚀 Demo](#)
+## `[02]` // ARSENAL
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,js,python,react,nextjs,nodejs,express,fastapi,tailwind,electron,threejs,flask&perline=12&theme=dark"/>
+  <br/>
+  <img src="https://skillicons.dev/icons?i=mongodb,postgres,redis,rabbitmq,docker,gcp,linux,tensorflow,opencv,arduino,raspberrypi,git&perline=12&theme=dark"/>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/LangGraph-000000?style=for-the-badge&logo=langchain&logoColor=00f0ff"/>
+  <img src="https://img.shields.io/badge/LangChain-000000?style=for-the-badge&logo=langchain&logoColor=00f0ff"/>
+  <img src="https://img.shields.io/badge/MCP-000000?style=for-the-badge&logo=anthropic&logoColor=c4b5fd"/>
+  <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white"/>
+  <img src="https://img.shields.io/badge/ChromaDB-000000?style=for-the-badge&logoColor=white"/>
+  <img src="https://img.shields.io/badge/MediaPipe-000000?style=for-the-badge&logo=mediapipe&logoColor=00f0ff"/>
+</p>
 
 ---
 
-### 🧠 ROSE - Responsive Omni-directional Smart Entity  
-🧠 LangChain + Voice + Memory + Multi-modal  
-> Your Agentic AI companion. Context-aware. Action-capable. Future-ready.  
-[🚧 Currently in Alpha](#)
+## `[03]` // ACTIVE MISSIONS
 
-</details>
-
----
-
-### 📊 GitHub Analytics
-
-<div align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=roshanpanda666&show_icons=true&theme=vision-friendly-dark&hide_border=true" />
-  <img width="49%" src="https://github-readme-streak-stats-eight.vercel.app/?user=roshanpanda666&theme=vision-friendly-dark&hide_border=true&border_radius=10&ring=FF00FF" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=roshanpanda666&theme=react-dark&hide_border=true&area=true" width="100%">
-</div>
+| ◉ | MISSION | TRANSMISSION |
+|:-:|---|---|
+| 🛰️ | **[R.O.S.E. MCP](https://github.com/roshanpanda666/rose-MCP)** | Jarvis-style AI that runs my Debian laptop + Android phone. Offline "Hey Rose" wake word, clap control, live-screen Jarvis mode, fingerprint-gated actions, 3D brain dashboard, ~500 tests. |
+| 🔭 | **[ATLAS](https://github.com/roshanpanda666/ATLAS)** | Autonomous research agent: multi-source tool-calling loops, live terminal telemetry, synthesized PDF reports. [`▶ launch`](https://atlas-ai-resarch.vercel.app/) |
+| 👁️ | **[S.A.D.I.A.S.C.](https://github.com/roshanpanda666/sadiasc-web-dashboard)** | AIoT surveillance grid: edge face recognition → SMS/audio alerts → real-time cloud dashboard. |
+| 🪐 | **[Kundalix AI](https://github.com/roshanpanda666/kundalix-ai)** | AI astrology PWA with background pipelines and a vision LLM. [`▶ launch`](https://kundalix-ai.vercel.app) |
 
 ---
 
-### 🎯 Currently Learning
+## `[04]` // TELEMETRY
 
-<img src="https://miro.medium.com/v2/resize:fit:1054/1*VVVfIEjkbnSrrwPgzr_DUg.png" alt="LangChain" width="300"/>
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=roshanpanda666&show_icons=true&theme=tokyonight&hide_border=true&bg_color=00000000&title_color=00f0ff&icon_color=ff2bd6&text_color=c4b5fd"/>
+  <img height="170" src="https://streak-stats.demolab.com?user=roshanpanda666&theme=tokyonight&hide_border=true&background=00000000&ring=00f0ff&fire=ff2bd6&currStreakLabel=00f0ff"/>
+</p>
 
-<img src="https://miro.medium.com/v2/resize:fit:536/1*2ofNU5JgKwcqT_wORFEK_w.png" alt="ChromaDB" width="300"/>
-
-<img src="https://huggingface.co/datasets/huggingface/brand-assets/resolve/main/hf-logo-with-title.png" alt="hugging face" width="300"/>
-
----
-
-### 📫 Let's Connect
-<div align="center">
-  <a href="https://roxian-space.vercel.app/connect">
-    <img src="https://img.shields.io/badge/Connect-0077B5?style=for-the-badge&logo=linktree&logoColor=white">
-  </a>
-  <a href="mailto:roshanpanda666@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white">
-  </a>
-</div>
+<p align="center">
+  <img width="100%" src="https://raw.githubusercontent.com/roshanpanda666/roshanpanda666/output/github-snake-dark.svg" alt="neon snake eating my contribution graph"/>
+</p>
 
 ---
 
-> _"First, solve the problem. Then, build an AI agent that solves all problems."_ 🔥
-
----
-
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=14&duration=3000&pause=1000&color=FF2BD6&center=true&vCenter=true&width=600&lines=%2F%2F+END+OF+TRANSMISSION;%2F%2F+RESPONSE+CHANNEL+OPEN"/>
+</p>
