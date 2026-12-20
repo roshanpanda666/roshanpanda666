@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=900&size=58&duration=3500&pause=2500&color=00F0FF&center=true&vCenter=true&width=820&height=110&lines=R+O+S+H+A+N" alt="ROSHAN"/>
+  <img src="./assets/swarm.gif" width="640" alt="a drone swarm assembles ROSHAN"/>
   <br/>
   <img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=16&duration=4000&pause=2000&color=C4B5FD&center=true&vCenter=true&width=820&height=30&lines=SYSTEM+ARCHITECT+%E2%80%A2+AI+%26+AUTOMATION+%E2%80%A2+AIoT+%E2%80%A2+FULL-STACK" alt="subtitle"/>
 </p>
