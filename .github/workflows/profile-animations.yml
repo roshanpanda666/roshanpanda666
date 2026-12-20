@@ -14,11 +14,18 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      # 3D contribution city -> profile-3d-contrib/*.svg
+      # 3D contribution city (all presets)
       - uses: yoshi389111/github-profile-3d-contrib@main
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
+
+      # animated rainbow 3D city -> profile-3d-contrib/profile-rainbow-animate.svg
+      - uses: yoshi389111/github-profile-3d-contrib@main
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+          SETTING_JSON: .github/3d-settings.json
 
       # contribution graph that launches every week as a firework -> assets/fireworks.svg
       - name: Build contribution fireworks
